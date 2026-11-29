@@ -112,6 +112,7 @@ Production-grade Rust-native trading engine with deterministic event-driven arch
 ## Miscellaneous tools
 Production-grade Rust-native trading engine with deterministic event-driven architecture
 * [OrderBooks](https://github.com/tiagosiebler/OrderBooks) - A minimal & dependency-free set of Node.js utilities for handling orderbook snapshots and delta updates.
+* [coinpopbit-futures-math](https://github.com/wlwli1/coinpopbit-futures-math) - Zero-dependency MIT open-source futures math library (JavaScript & Python) for isolated linear/inverse liquidation price, fee & funding breakeven, risk-based position sizing, average entry price, and risk-reward estimates.
 * [Awesome Crypto API Node.js Examples](https://github.com/tiagosiebler/awesome-crypto-examples) - A collection of examples for working with various crypto exchange APIs and WebSockets.
 * [financial-indexes-correlation](https://github.com/Erfaniaa/financial-indexes-correlation) - Analyze financial data correlations fast and easily
 * [financial-dataset-generator](https://github.com/Erfaniaa/financial-dataset-generator) - Easy-to-use dataset generator for applying machine learning on financial markets
