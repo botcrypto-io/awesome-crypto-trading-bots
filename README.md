@@ -98,6 +98,7 @@ Production-grade Rust-native trading engine with deterministic event-driven arch
 * [NanoStack](https://github.com/nano-labs-io/nanostack-api) - Permissionless cross-chain execution API — 59 chains, 8-15 bps fees, real-time signal data with BLAKE3 proofs.
 * [Nomics API](https://p.nomics.com/cryptocurrency-bitcoin-api) - Trades and orders, market data, market cap.
 * [shrimpy developers](https://developers.shrimpy.io/) - Real-time full order book data, limit orders, open orders, smart order routing, exchange account management, user management, and a complete cloud infrastructure solution right out of the box.
+* [TraderMarketCap](https://tradermarketcap.com) - Free crypto prices, market caps and volume where every number links to its source. REST API, a CoinGecko-compatible endpoint and an MCP server for AI agents. Open source (MIT).
 * [Tradifull API](https://docs.tradifull.com/) - Direct access to exchanges tickers in a unified way, or to our calculated average prices, low, high, volumes, available in a lot of fiats/stable coins. Free for all.
 
 ## Charting libraries
@@ -117,6 +118,7 @@ Production-grade Rust-native trading engine with deterministic event-driven arch
 * [financial-dataset-generator](https://github.com/Erfaniaa/financial-dataset-generator) - Easy-to-use dataset generator for applying machine learning on financial markets
 * [undervalued-crypto-finder](https://github.com/Erfaniaa/undervalued-crypto-finder) - Get a list of cryptocurrencies which are now cheap and may be a good opportunity for investment. This project finds some cryptocurrencies which are below the daily moving average (eg. MA200).
 * [Gunbot Quant](https://github.com/GuntharDeNiro/gunbot-quant) - Standalone application for market screening and backtesting, focus on screening with algo trading in mind, offers repeatable workflows and useful, beautiful reports.
+* [Slipway practice kit](https://github.com/Slipway-exchange/slipway-practice-kit) - Dependency-free JavaScript and Python kits, a CCXT-style connector and a Freqtrade setup for testing bots against a fake-money exchange with real order books and a public leaderboard (Dec 1-30, 2026).
 * [Wealthfolio](https://github.com/wealthfolio/wealthfolio) - A beautiful, private, local-first personal finance tracker. Investments, net worth, spending, and simulations.
 
 ## Development Communities
