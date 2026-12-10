@@ -98,6 +98,7 @@ Production-grade Rust-native trading engine with deterministic event-driven arch
 * [NanoStack](https://github.com/nano-labs-io/nanostack-api) - Permissionless cross-chain execution API — 59 chains, 8-15 bps fees, real-time signal data with BLAKE3 proofs.
 * [Nomics API](https://p.nomics.com/cryptocurrency-bitcoin-api) - Trades and orders, market data, market cap.
 * [shrimpy developers](https://developers.shrimpy.io/) - Real-time full order book data, limit orders, open orders, smart order routing, exchange account management, user management, and a complete cloud infrastructure solution right out of the box.
+* [SypherScore](https://sypherscore.com) - Live cross-venue perpetual DEX funding rate arbitrage screener, backtester, and non-custodial market-making automation (Vesper).
 * [Tradifull API](https://docs.tradifull.com/) - Direct access to exchanges tickers in a unified way, or to our calculated average prices, low, high, volumes, available in a lot of fiats/stable coins. Free for all.
 
 ## Charting libraries
@@ -111,6 +112,7 @@ Production-grade Rust-native trading engine with deterministic event-driven arch
 
 ## Miscellaneous tools
 Production-grade Rust-native trading engine with deterministic event-driven architecture
+* [perp-dex-cpm-calculator](https://github.com/sdsaw3/perp-dex-cpm-calculator) - Zero-dependency Python CLI & library to calculate true Cost per $1M Volume (CPM) and TCO for perpetual DEX market making.
 * [OrderBooks](https://github.com/tiagosiebler/OrderBooks) - A minimal & dependency-free set of Node.js utilities for handling orderbook snapshots and delta updates.
 * [Awesome Crypto API Node.js Examples](https://github.com/tiagosiebler/awesome-crypto-examples) - A collection of examples for working with various crypto exchange APIs and WebSockets.
 * [financial-indexes-correlation](https://github.com/Erfaniaa/financial-indexes-correlation) - Analyze financial data correlations fast and easily
