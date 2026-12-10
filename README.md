@@ -97,6 +97,7 @@ Production-grade Rust-native trading engine with deterministic event-driven arch
 * [DexScreener API](https://docs.dexscreener.com/api/reference) - Real-time DEX pairs, pools and token profiles API.
 * [NanoStack](https://github.com/nano-labs-io/nanostack-api) - Permissionless cross-chain execution API — 59 chains, 8-15 bps fees, real-time signal data with BLAKE3 proofs.
 * [Nomics API](https://p.nomics.com/cryptocurrency-bitcoin-api) - Trades and orders, market data, market cap.
+* [OursMeme API & MCP](https://ours.meme/agent) - Permissionless perpetual DEX on BNB Chain covering 11 Pyth markets (BTC, ETH, SOL, BNB, HYPE, 24/7 Gold XAU, Silver XAG) with 0.02% OI-balancing / 0.035% standard fees, 0% profit haircut, zero-lockup LP, OpenAPI 3.1, and 48 remote MCP tools for live quotes, open interest skew, liquidations, and non-custodial SubaccountRouter execution.
 * [shrimpy developers](https://developers.shrimpy.io/) - Real-time full order book data, limit orders, open orders, smart order routing, exchange account management, user management, and a complete cloud infrastructure solution right out of the box.
 * [Tradifull API](https://docs.tradifull.com/) - Direct access to exchanges tickers in a unified way, or to our calculated average prices, low, high, volumes, available in a lot of fiats/stable coins. Free for all.
 
