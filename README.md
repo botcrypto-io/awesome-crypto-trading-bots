@@ -46,6 +46,9 @@ Create **trading bots** and follow **smart investors** with [Coinrule](https://c
 * [crypto-trading-strategy-backtester](https://github.com/Erfaniaa/crypto-trading-strategy-backtester) - Easy-to-use cryptocurrency trading strategy simulator and backtester
 * [binance-futures-trading-bot](https://github.com/Erfaniaa/binance-futures-trading-bot) - Easy-to-use multi-strategic automatic trading for Binance Futures with Telegram integration
 * [Solie](https://github.com/cunarist/solie) - The ultimate trading bot designed for targeting the futures markets of Binance. It enables you to create and customize your own trading strategies, simulating them using real historical data from Binance with the power of Python.
+* [pumpfun-bonkfun-bot](https://github.com/chainstacklabs/pumpfun-bonkfun-bot) - Python trading and sniping bot for Solana launchpads (pump.fun, letsbonk.fun and other Raydium LaunchLab platforms) that watches for new coins through logs, blocks, Geyser or shreds listeners, buys, and exits on time-based or take-profit/stop-loss rules.
+* [hyperliquid-trading-bot](https://github.com/chainstacklabs/hyperliquid-trading-bot) - Python grid trading bot for Hyperliquid with YAML strategy configs, stop-loss, take-profit and drawdown limits, plus learning examples for the Hyperliquid API.
+* [polymarket-alpha-bot](https://github.com/chainstacklabs/polymarket-alpha-bot) - Finds hedging pairs across correlated Polymarket markets with an LLM pipeline and trades them from a local dashboard.
 * [OpenTrader](https://github.com/bludnic/opentrader) - Self-hosted crypto trading bot featuring built-in strategies like GRID and DCA. Provides a UI for managing multiple bots, including paper trading and backtesting capabilities. Supports 100+ exchanges via CCXT.
 Production-grade Rust-native trading engine with deterministic event-driven architecture
 ## Technical analysis libraries
