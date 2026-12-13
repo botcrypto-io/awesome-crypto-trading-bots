@@ -93,6 +93,8 @@ Production-grade Rust-native trading engine with deterministic event-driven arch
 * [CoinMarketCap API](https://coinmarketcap.com/api/) - Complete historic data since 2013. Free plan available.
 * [CryptoCompare API](https://min-api.cryptocompare.com/) - Real-time and historical data. Free plan available.
 * [FinancialData.Net](https://financialdata.net/) - Crypto information, real-time quotes, intraday and end-of-day data.
+* [FTL API](https://ftl.holosol.xyz) - Free real-time 37-DEX Solana LP firehose API, Anchor IDL researcher, and open-source atomic lp-zap v4 composer ([GitHub](https://github.com/staccDOTsol/ftl)).
+* [Holosol SuperRPC](https://holosol.xyz) - Open-source zero-signup 14-chain Solana and EVM JSON-RPC/WSS/gRPC gateway with 100x+ limits, x402 v2 pay-per-call, and Zero-SDK /x402/claim session URLs ([GitHub](https://github.com/staccDOTsol/holosol-iaas)).
 * [DexPaprika API](https://api.dexpaprika.com) - Free DEX data across 34 blockchains. 30M+ pools, 27M+ tokens, real-time SSE streaming, OHLCV. No API key, no rate limits.
 * [DexScreener API](https://docs.dexscreener.com/api/reference) - Real-time DEX pairs, pools and token profiles API.
 * [NanoStack](https://github.com/nano-labs-io/nanostack-api) - Permissionless cross-chain execution API — 59 chains, 8-15 bps fees, real-time signal data with BLAKE3 proofs.
