@@ -84,6 +84,7 @@ Production-grade Rust-native trading engine with deterministic event-driven arch
 
 ## API and data providers
 
+* [BaseGuard x402 Oracle](https://baseguard.xyz) - 46 pay-per-call Base & Solana trading, pre-trade honeypot/rug-check, tx drainer firewall, DEX liquidity, whale flow, Solana new-pairs alpha & JSON-RPC APIs ($0.001–$0.02 USDC via x402, zero API keys, MCP: `npx -y @baseguard1324/x402-oracle`).
 * [Bitquery](https://bitquery.io/) - Blockchain and DEX data APIs.
 * [Codex API](https://www.codex.io/) - Real-time and historical token prices, charts and holder data across 80+ networks. Free plan available.
 * [CoinAPI](https://www.coinapi.io/) - 308 exchanges integrated in a single API. Real-time and historical data.
