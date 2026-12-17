@@ -128,5 +128,6 @@ Production-grade Rust-native trading engine with deterministic event-driven arch
 
 ### Forums
 
+- [Blix Trade (`blixtrade`)](https://github.com/blixtrade) - MIT-licensed, zero-dependency Node.js & Python tools for Solana/memecoin traders: `memecoin-paper-trading`, `solana-pnl-tracker`, `solana-rug-checker`, `solana-whale-tracker`, `memecoin-api` SDK and MCP servers.
 - [Algotrading Crypto](https://algotradingcrypto.com) - Official forum for community of traders using algorithms, bots or auto trading software in crypto.
 
