@@ -100,6 +100,7 @@ Production-grade Rust-native trading engine with deterministic event-driven arch
 * [shrimpy developers](https://developers.shrimpy.io/) - Real-time full order book data, limit orders, open orders, smart order routing, exchange account management, user management, and a complete cloud infrastructure solution right out of the box.
 * [Tradifull API](https://docs.tradifull.com/) - Direct access to exchanges tickers in a unified way, or to our calculated average prices, low, high, volumes, available in a lot of fiats/stable coins. Free for all.
 
+* [crypto-perp-funding-arb-radar](https://github.com/Tomsabay/crypto-perp-funding-arb-radar) - Zero-dependency Python scanner & [live web terminal](https://stylefuse.top/funding/) tracking Hyperliquid (235+ perps) and Deribit annualized funding APR, mark-vs-oracle basis, and open interest.
 ## Charting libraries
 
 * [TradingView](https://fr.tradingview.com/widget/) - Charts and real-time quotes. You can use TradingView data or your own data. Free to use.
