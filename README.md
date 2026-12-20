@@ -118,6 +118,7 @@ Production-grade Rust-native trading engine with deterministic event-driven arch
 * [undervalued-crypto-finder](https://github.com/Erfaniaa/undervalued-crypto-finder) - Get a list of cryptocurrencies which are now cheap and may be a good opportunity for investment. This project finds some cryptocurrencies which are below the daily moving average (eg. MA200).
 * [Gunbot Quant](https://github.com/GuntharDeNiro/gunbot-quant) - Standalone application for market screening and backtesting, focus on screening with algo trading in mind, offers repeatable workflows and useful, beautiful reports.
 * [Wealthfolio](https://github.com/wealthfolio/wealthfolio) - A beautiful, private, local-first personal finance tracker. Investments, net worth, spending, and simulations.
+* [crypto-quant-calculators](https://github.com/StaRKCrypto/crypto-quant-calculators) - MIT-licensed, zero-dependency JavaScript and Python library of crypto trading formulas: perp liquidation price and risk-based position sizing, funding rate cost and APR, leverage PnL and fee breakeven, Polymarket Kelly bet sizing and Yes/No arbitrage, and impermanent loss. Free browser calculators at [tools.stark-bot.com](https://tools.stark-bot.com).
 
 ## Development Communities
 ### Telegram
