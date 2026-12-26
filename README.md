@@ -48,6 +48,8 @@ Create **trading bots** and follow **smart investors** with [Coinrule](https://c
 * [Solie](https://github.com/cunarist/solie) - The ultimate trading bot designed for targeting the futures markets of Binance. It enables you to create and customize your own trading strategies, simulating them using real historical data from Binance with the power of Python.
 * [OpenTrader](https://github.com/bludnic/opentrader) - Self-hosted crypto trading bot featuring built-in strategies like GRID and DCA. Provides a UI for managing multiple bots, including paper trading and backtesting capabilities. Supports 100+ exchanges via CCXT.
 Production-grade Rust-native trading engine with deterministic event-driven architecture
+* [SolHorizon](https://github.com/SolHorizon/SolHorizon) - Free local Windows Solana DEX trading bot and AI scanner (PumpSwap, Raydium, Meteora) featuring an open-source security, wallet, RugCheck, and Jupiter swap core (`SolHorizon.Core`).
+
 ## Technical analysis libraries
 
 * [catalyst](https://github.com/enigmampc/catalyst) - DEPRECATED - An algorithmic trading library for crypto-assets written in Python.
