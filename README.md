@@ -85,6 +85,7 @@ Production-grade Rust-native trading engine with deterministic event-driven arch
 ## API and data providers
 
 * [Bitquery](https://bitquery.io/) - Blockchain and DEX data APIs.
+* [Carbium](https://carbium.sh/docs/quote) - Solana swap API: one call quotes a trade across 30 kinds of pools, a second returns the unsigned transaction for your own wallet. Free plan, no API key needed to try.
 * [Codex API](https://www.codex.io/) - Real-time and historical token prices, charts and holder data across 80+ networks. Free plan available.
 * [CoinAPI](https://www.coinapi.io/) - 308 exchanges integrated in a single API. Real-time and historical data.
 * [CoinCap API](https://docs.coincap.io/) - Real-time and historical data. Free for all.
