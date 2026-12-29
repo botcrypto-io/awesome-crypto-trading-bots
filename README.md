@@ -84,6 +84,7 @@ Production-grade Rust-native trading engine with deterministic event-driven arch
 
 ## API and data providers
 
+* [Arbitron Finance open data](https://arbitron.finance/data) - Free JSON and CSV files of price gaps for 48 coins across 18 exchanges, plus a daily gap index. No API key.
 * [Bitquery](https://bitquery.io/) - Blockchain and DEX data APIs.
 * [Codex API](https://www.codex.io/) - Real-time and historical token prices, charts and holder data across 80+ networks. Free plan available.
 * [CoinAPI](https://www.coinapi.io/) - 308 exchanges integrated in a single API. Real-time and historical data.
